@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vibe Voyage",
+  "description": "A smart, AI-powered travel planning platform featuring mood-based discovery, intelligent itineraries, and budget estimation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
